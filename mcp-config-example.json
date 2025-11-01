@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "website-cloner": {
+      "command": "node",
+      "args": ["C:\\Users\\amand\\OneDrive\\Desktop\\web-clone\\dist\\index.js"],
+      "env": {}
+    }
+  }
+}
